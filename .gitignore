@@ -1,0 +1,44 @@
+# ══════════════════════════════════════════════════════════════════
+# BeyondTheStay — files Git must never track
+# ══════════════════════════════════════════════════════════════════
+
+# ── Secrets and machine-specific settings ─────────────────────────
+# config.php holds database credentials and API keys. config.example.php
+# is the committed template; this one never leaves the machine.
+app/config/config.php
+
+# ── User-uploaded content ─────────────────────────────────────────
+# Lease documents, ID copies, proof of registration. Real or test, this
+# is personal data and has no business in a public repository.
+public/uploads/*
+!public/uploads/.htaccess
+!public/uploads/.gitkeep
+
+# ── Downloaded stock photography ──────────────────────────────────
+# Fetched from the image API and cached locally. Regenerate with
+# php database/fetch_images.php rather than committing binaries.
+public/assets/img/properties/*
+!public/assets/img/properties/.gitkeep
+
+# ── Test artefacts ────────────────────────────────────────────────
+tests/.venv/
+tests/reports/
+tests/**/__pycache__/
+.pytest_cache/
+*.pyc
+
+# ── Dependencies ──────────────────────────────────────────────────
+vendor/
+node_modules/
+
+# ── Database dumps ────────────────────────────────────────────────
+*.sql.bak
+backups/*.sql
+
+# ── Editor and OS noise ───────────────────────────────────────────
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.log
+*.pid
