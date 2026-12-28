@@ -967,6 +967,8 @@ input[type="range"] { width: 100%; accent-color: var(--bts-forest); height: 30px
 .buybox dd { font-variant-numeric: tabular-nums; }
 .buybox .row--total { border-top: 1px solid var(--bts-hairline); padding-top: 10px; font-weight: 700; }
 .buybox .row--total dt { color: var(--bts-ink); }
+/* The calculator panel is dark, so its note is white. The buybox is not. */
+.buybox .calc__disclaimer { color: var(--bts-ink-muted); }
 
 .form-card {
   background: #fff; border: 1px solid var(--bts-hairline);
